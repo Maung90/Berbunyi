@@ -48,7 +48,7 @@ class QrisNotificationService : NotificationListenerService(), TextToSpeech.OnIn
             Notification.Builder(this, CHANNEL_ID)
         } else {
             Notification.Builder(this)
-        }.setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
+        }.setSmallIcon(R.drawable.ic_notification)
             .setContentTitle("QRIS Soundbox Aktif")
             .setContentText("Memantau pembayaran masuk")
             .setCategory(Notification.CATEGORY_SERVICE)
